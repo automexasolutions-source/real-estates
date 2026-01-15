@@ -89,7 +89,7 @@ export function StatsCounter() {
                 </motion.div>
 
                 <motion.div
-                  className="text-4xl md:text-5xl font-bold text-foreground mb-2"
+                  className="text-xl md:text-5xl font-bold text-foreground mb-2"
                 >
                   <AnimatedNumber value={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
                 </motion.div>

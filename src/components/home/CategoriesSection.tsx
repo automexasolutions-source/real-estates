@@ -32,7 +32,7 @@ export function CategoriesSection() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2 md:gap-6">
           {categories.map((category, index) => {
             const Icon = iconMap[category.icon] || Home;
             return (
@@ -45,12 +45,12 @@ export function CategoriesSection() {
               >
                 <Link
                   to={`/properties?type=${category.name.toLowerCase()}`}
-                  className="group block bg-card rounded-2xl p-6 text-center shadow-card hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1"
+                  className="group block bg-card rounded-2xl px-1 py-6 text-center shadow-card hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1"
                 >
                   <div className="w-14 h-14 mx-auto mb-4 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:scale-110 transition-all duration-300">
                     <Icon className="h-7 w-7 text-primary group-hover:text-primary-foreground transition-colors" />
                   </div>
-                  <h3 className="font-semibold text-foreground mb-1">{category.name}</h3>
+                  <h3 className="font-medium md:font-semibold -ml-2 md:ml-0 text-sm md:text-xl text-foreground mb-1">{category.name}</h3>
                   <p className="text-sm text-muted-foreground">
                     {category.count.toLocaleString()} listings
                   </p>

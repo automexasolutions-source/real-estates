@@ -435,9 +435,9 @@ export const stats = [
 
 export const categories = [
   { name: "Houses", count: 1234, icon: "Home" },
-  { name: "Apartments", count: 856, icon: "Building" },
+  { name: "Apartment", count: 856, icon: "Building" },
   { name: "Condos", count: 432, icon: "Building2" },
-  { name: "Townhouses", count: 298, icon: "Warehouse" },
+  { name: "Town", count: 298, icon: "Warehouse" },
   { name: "Villas", count: 167, icon: "Castle" },
   { name: "Land", count: 89, icon: "Mountain" },
 ];

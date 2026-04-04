@@ -280,7 +280,9 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-
+<p style="text-align: center; padding: 20px; font-weight: bold; color: #ff0000;">
+  VERIFIED: MADE BY ZAIN HASSAN - AUTOMEXA SOLUTIONS
+</p>
       <Footer />
     </div>
   );
